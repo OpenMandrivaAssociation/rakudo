@@ -1,7 +1,7 @@
 %undefine _debugsource_packages
 
 Name:           rakudo
-Version:        2026.07
+Version:        2026.11
 Release:        1
 
 Summary:        A Raku compiler and runtime
@@ -11,9 +11,9 @@ URL:            https://www.rakudo.org/
 Source0:        https://rakudo.org/dl/rakudo/rakudo-%{version}.tar.gz
 
 BuildRequires:	make
-BuildRequires:  pkgconfig(moar)
+BuildRequires:  pkgconfig(moar) >= 2026.11
 BuildRequires:  pkgconfig(readline)
-BuildRequires:	nqp
+BuildRequires:	nqp >= 2026.11
 BuildRequires:	perl
 BuildRequires:	perl(ExtUtils::Command)
 BuildRequires:	perl(IPC::Cmd)
